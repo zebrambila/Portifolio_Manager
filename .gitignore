@@ -1,0 +1,158 @@
+# ==========================================
+# Visual Studio
+# ==========================================
+.vs/
+.vscode/
+*.sln.docstates
+*.user
+*.userprefs
+*.VisualState.xml
+*.suo
+*.vcxproj.filters
+*.vcxproj.user
+
+# ==========================================
+# Build Results
+# ==========================================
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.log
+
+# ==========================================
+# NuGet
+# ==========================================
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+.nupkg
+.nuspec
+nuget.config
+project.lock.json
+project.assets.json
+
+# ==========================================
+# IDE - Visual Studio Code
+# ==========================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# ==========================================
+# IDE - Rider
+# ==========================================
+.idea/
+*.sln.iml
+*.DotSettings
+*.DotSettings.user
+
+# ==========================================
+# OS
+# ==========================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==========================================
+# Test Results
+# ==========================================
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+trx/
+*.trx
+
+# ==========================================
+# Temporary Files
+# ==========================================
+~$*
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Entity Framework
+# ==========================================
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Environment Files
+# ==========================================
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Staging.json
+
+# ==========================================
+# Application Specific
+# ==========================================
+launchSettings.json
+wwwroot/
+node_modules/
+dist/
+build/
+
+# ==========================================
+# Rider - JetBrains IDE
+# ==========================================
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/shelf
+
+# ==========================================
+# ReSharper is JetBrains' static analysis as you type solution.
+# ==========================================
+.resharper
+*.resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# ==========================================
+# Azure
+# ==========================================
+azure-pipelines.yml
+.azure/
+
+# ==========================================
+# Docker
+# ==========================================
+docker-compose.override.yml
+
+# ==========================================
+# Visual Studio Cache/Options
+# ==========================================
+.cache/
+.vs_token_access.xml
+
+# ==========================================
+# Logs from running tests
+# ==========================================
+!**/packages/repositories.config
